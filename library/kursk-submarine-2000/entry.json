@@ -1,0 +1,123 @@
+{
+ "slug": "kursk-submarine-2000",
+ "event": "The Kursk submarine disaster, 2000",
+ "then_year": 2000,
+ "actors": [
+  "submarine",
+  "submarines",
+  "nuclear submarine",
+  "Putin",
+  "Kremlin",
+  "Russian navy",
+  "Northern Fleet",
+  "Barents Sea",
+  "Borei",
+  "surrounded by enemies",
+  "Murmansk"
+ ],
+ "music": "Beyond the Lows",
+ "then_focus": [
+  0.5,
+  0.5
+ ],
+ "then": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/%D0%A0%D1%83%D0%B1%D0%BA%D0%B0_%D0%9A%D1%83%D1%80%D1%81%D0%BA%D0%B0.jpg",
+  "credit": "Memorial to the crew of the submarine Kursk, Murmansk — Insider — CC BY-SA 4.0 (via Wikimedia Commons)",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "now_people": [
+  {
+   "article": "Vladimir Putin",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  }
+ ],
+ "end_ideas": [
+  {
+   "title": "TRUTH OR SPIN?",
+   "sub": "KURSK, 2000"
+  },
+  {
+   "title": "WHO TO TRUST?",
+   "sub": "KURSK, 2000"
+  }
+ ],
+ "examples": {
+  "line1": "This week, Putin visited Russia's new nuclear submarine, and the Kremlin said Russia is surrounded by enemies.",
+  "line2": "But in 2000, another Russian nuclear submarine sank, and the Kremlin was slow to say so.",
+  "now_tag": "MOSCOW · 2026",
+  "now": "Now the Kremlin is showing off its new submarines.",
+  "question": "Does the Kremlin tell the whole truth when things go wrong?"
+ },
+ "facts": "In August 2000 the Russian nuclear submarine Kursk sank in the Barents Sea with all 118 men aboard. Russia was slow to admit the disaster and slow to accept help. President Putin, months into office, was criticized for his silence. Days later he met the families in Vidyayevo. Asked on American television what had happened to the submarine, he answered: It sank. Every August Russia still marks the anniversary.",
+ "images": {
+  "memorial": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/%D0%A0%D1%83%D0%B1%D0%BA%D0%B0_%D0%9A%D1%83%D1%80%D1%81%D0%BA%D0%B0.jpg",
+   "credit": "Memorial to the crew of the submarine Kursk, Murmansk — Insider — CC BY-SA 4.0 (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "families": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Vladimir_Putin_22_August_2000-1.jpg",
+   "credit": "Vladimir Putin meets relatives of the Kursk crew, Vidyayevo, 22 August 2000 — Presidential Press and Information Office — CC BY 4.0 (via Wikimedia Commons)",
+   "focus": [
+    0.4,
+    0.4
+   ]
+  },
+  "families2": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Vladimir_Putin_22_August_2000-2.jpg",
+   "credit": "Vladimir Putin with relatives of the Kursk crew, Vidyayevo, 22 August 2000 — Presidential Press and Information Office — CC BY 4.0 (via Wikimedia Commons)",
+   "focus": [
+    0.7,
+    0.4
+   ]
+  },
+  "king": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Vladimir_Putin_with_Larry_King.jpg",
+   "credit": "Vladimir Putin on American television, September 2000 — Presidential Press and Information Office — CC BY 4.0 (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  "ceremony": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Kursk_submarine_disaster_2023_memorial_ceremony_01.jpg",
+   "credit": "The annual memorial ceremony for the Kursk disaster, 2023 — Ministry of Defence of the Russian Federation — CC BY 4.0 (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "lines": [
+  {
+   "show": "memorial",
+   "tag": "AUG 2000",
+   "say": "In August 2000, the nuclear submarine Kursk sank in the Barents Sea with all one hundred and eighteen men aboard."
+  },
+  {
+   "show": "families",
+   "tag": "22 AUG 2000",
+   "say": "Russia was slow to admit it. Putin, months into office, was criticized for his silence, and days later met the families.",
+   "also": "families2"
+  },
+  {
+   "show": "king",
+   "tag": "SEPT 2000",
+   "say": "Asked on American television what had happened to the submarine, he answered: It sank."
+  },
+  {
+   "show": "ceremony",
+   "tag": "2023",
+   "say": "Every August, Russia still marks the anniversary."
+  }
+ ]
+}
