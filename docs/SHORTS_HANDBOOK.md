@@ -258,3 +258,5 @@ if it was idle the days are simply missed (17, 18, 20 Nov).
   session takes over.
 - Long-form schedules (weekly_timely, weekly_longform, daily_publish,
   topic_scout) are commented out. Keep them off.
+
+- 30 Nov: GitHub is reached only with `gh api` (MCP retired). Backup posted Putin new submarine / Kursk 2000 (new entry kursk-submarine-2000): https://youtube.com/shorts/k-tfh2IsjAg. Auto job has posted 2 so far (10, 19 Nov); keep backup on.
