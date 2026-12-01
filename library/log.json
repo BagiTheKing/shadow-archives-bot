@@ -288,5 +288,14 @@
   "date": "2026-12-01",
   "status": "skipped",
   "reason": "no headline matches a library entry"
+ },
+ {
+  "date": "2026-12-01",
+  "status": "posted",
+  "slug": "london-blitz-1940",
+  "headline": "Five killed as Russia launches daytime missile attack on Kyiv",
+  "title": "Russia Hits Kyiv in Daytime Strike. In 1940 Germany Bombed London to Break It #shorts",
+  "url": "https://youtube.com/shorts/ui2yj1ftTX4",
+  "reason": "hand-made backup (daily job: no entry fit)"
  }
 ]
