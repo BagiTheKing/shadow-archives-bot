@@ -1,0 +1,14 @@
+{
+ "now": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Friedrich_Merz_and_Volodymyr_Zelenskyy_in_Kyiv_2026_%281791124267%29.jpg",
+  "credit": "Volodymyr Zelenskyy, Kyiv 2026 — Vinnytsia Oblast State Administration — CC BY 4.0 (via Wikimedia Commons)"
+ },
+ "then": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/NATO_Summit%2C_Vilnius.P061598-103832_%28cropped%29.jpg",
+  "credit": "German Dornier Do 17 bombers over London, 7 September 1940 — Dati Bendo/European Commission — CC BY 4.0 (via Wikimedia Commons)",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ }
+}
