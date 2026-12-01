@@ -278,5 +278,10 @@
   "date": "2026-11-30",
   "status": "skipped",
   "reason": "already posted today"
+ },
+ {
+  "date": "2026-12-01",
+  "status": "skipped",
+  "reason": "no headline matches a library entry"
  }
 ]
