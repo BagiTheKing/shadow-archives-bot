@@ -1,0 +1,14 @@
+{
+ "now": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/COP31_-_Ant%C3%B3nio_Guterres_02.jpg",
+  "credit": "António Guterres, COP31, 2026 — CC BY-SA 4.0 (via Wikimedia Commons)"
+ },
+ "then": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Boutros_Boutros_Ghali_%281993%29.jpg",
+  "credit": "Boutros Boutros-Ghali, UN Secretary-General (portrait, 1993) — EC - Audiovisual Service — CC BY 4.0 (via Wikimedia Commons)",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ }
+}

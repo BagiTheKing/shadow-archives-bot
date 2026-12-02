@@ -1,0 +1,110 @@
+{
+ "slug": "un-secretary-general-1996",
+ "event": "The 1996 veto of Boutros-Ghali's second term as UN Secretary-General",
+ "then_year": 1996,
+ "actors": [
+  "Guterres",
+  "Secretary-General",
+  "United Nations",
+  "UN",
+  "Security Council",
+  "veto",
+  "successor"
+ ],
+ "music": "Beyond the Lows",
+ "then_focus": [
+  0.5,
+  0.4
+ ],
+ "then": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Boutros_Boutros_Ghali_%281993%29.jpg",
+  "credit": "Boutros Boutros-Ghali, UN Secretary-General (portrait, 1993) — EC - Audiovisual Service — CC BY 4.0 (via Wikimedia Commons)",
+  "focus": [
+   0.5,
+   0.4
+  ]
+ },
+ "now_people": [
+  {
+   "article": "António Guterres",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  }
+ ],
+ "end_ideas": [
+  {
+   "title": "WHO PICKS THE UN CHIEF?",
+   "sub": "NEW YORK, 1996"
+  },
+  {
+   "title": "ONE VETO DECIDES?",
+   "sub": "NEW YORK, 1996"
+  }
+ ],
+ "examples": {
+  "line1": "This week, the UN still had no agreed successor to António Guterres, who steps down this month.",
+  "line2": "But in 1996, one American veto blocked Boutros-Ghali's second term.",
+  "now_tag": "NEW YORK · 2026",
+  "now": "Now the world's top diplomat job is open.",
+  "question": "Should one country be able to veto the UN chief?"
+ },
+ "facts": "In November 1996 UN Secretary-General Boutros Boutros-Ghali sought a second term. Fourteen of the fifteen Security Council members backed him, but the United States vetoed it. After weeks of deadlock, the Council settled on Kofi Annan of Ghana in December 1996, and he took office on 1 January 1997.",
+ "images": {
+  "bbg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Boutros_Boutros_Ghali_%281993%29.jpg",
+   "credit": "Boutros Boutros-Ghali, UN Secretary-General (portrait, 1993) — EC - Audiovisual Service — CC BY 4.0 (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  "un": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/United_Nations_Secretariat_Building%2C_Manhattan%2C_New_York_%282480503715%29.jpg",
+   "credit": "United Nations Secretariat Building, New York, 1996 — Ken Lund from Reno, Nevada, USA — CC BY-SA 2.0 (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "troops": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/United_Nations_Boutros-Ghali_Secretary_reviews_Pakistani_UNITAF_forces.jpg",
+   "credit": "Boutros-Ghali reviews UN troops, 1993 — SSGT Lemuel Casillas — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "annan": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Annan_Occhetto.jpg",
+   "credit": "Kofi Annan, 1997 — Unknown authorUnknown author — CC BY-SA 4.0 (via Wikimedia Commons)",
+   "focus": [
+    0.35,
+    0.4
+   ]
+  }
+ },
+ "lines": [
+  {
+   "show": "bbg",
+   "tag": "NOV 1996",
+   "say": "In November 1996, UN Secretary-General Boutros Boutros-Ghali asked for a second term."
+  },
+  {
+   "show": "troops",
+   "tag": "1992-96",
+   "say": "He had led the United Nations since 1992, through the wars in Somalia and Bosnia."
+  },
+  {
+   "show": "un",
+   "tag": "NEW YORK 1996",
+   "say": "Fourteen of the fifteen Security Council members backed him, but the United States vetoed it."
+  },
+  {
+   "show": "annan",
+   "tag": "DEC 1996",
+   "say": "After weeks of deadlock, the Council chose Kofi Annan of Ghana."
+  }
+ ]
+}
