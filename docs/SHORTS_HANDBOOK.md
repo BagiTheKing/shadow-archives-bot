@@ -261,3 +261,4 @@ if it was idle the days are simply missed (17, 18, 20 Nov).
 
 - 30 Nov: GitHub is reached only with `gh api` (MCP retired). Backup posted Putin new submarine / Kursk 2000 (new entry kursk-submarine-2000): https://youtube.com/shorts/k-tfh2IsjAg. Auto job has posted 2 so far (10, 19 Nov); keep backup on.
 - 1 Dec: Backup posted Kyiv daytime strike / London Blitz 1940 (new entry london-blitz-1940): https://youtube.com/shorts/ui2yj1ftTX4. Note: library_add ids are photo-only numbers (sheet numbers), not catalog list positions.
+- 2 Dec: Backup posted UN successor deadlock / Boutros-Ghali veto 1996 (new entry un-secretary-general-1996): https://youtube.com/shorts/QT2wRDlALEw.
