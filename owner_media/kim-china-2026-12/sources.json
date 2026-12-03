@@ -1,0 +1,14 @@
+{
+ "now": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Kim_Jong-un_at_Diaoyutai_in_Beijing_%282025%29_%28cropped%29_%281%29.jpg",
+  "credit": "Kim Jong Un, Beijing, September 2025 — CC BY 4.0 (via Wikimedia Commons)"
+ },
+ "then": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Chinese_Roadblock.jpg",
+  "credit": "Korean War, winter 1950 — PLA Academy of Military Science — Public domain (via Wikimedia Commons)",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ }
+}

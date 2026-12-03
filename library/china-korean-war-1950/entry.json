@@ -1,0 +1,111 @@
+{
+ "slug": "china-korean-war-1950",
+ "event": "China enters the Korean War, 1950",
+ "then_year": 1950,
+ "actors": [
+  "Kim Jong Un",
+  "North Korea",
+  "Xi Jinping",
+  "China",
+  "Beijing",
+  "Pyongyang",
+  "Korean"
+ ],
+ "music": "Beyond the Lows",
+ "then_focus": [
+  0.5,
+  0.5
+ ],
+ "then": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Chinese_Roadblock.jpg",
+  "credit": "Korean War, winter 1950 — PLA Academy of Military Science — Public domain (via Wikimedia Commons)",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "now_people": [
+  {
+   "article": "Kim Jong Un",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  }
+ ],
+ "end_ideas": [
+  {
+   "title": "FRIENDS OR USEFUL?",
+   "sub": "KOREA, 1950"
+  },
+  {
+   "title": "SAME ALLIES AGAIN?",
+   "sub": "KOREA, 1950"
+  }
+ ],
+ "examples": {
+  "line1": "This week, Kim Jong Un made his first state visit to China, and Xi Jinping gave him a lavish welcome.",
+  "line2": "But in 1950, China fought a war to rescue North Korea.",
+  "now_tag": "BEIJING · 2026",
+  "now": "Now the old allies are close again.",
+  "question": "Is China's bond with North Korea still that strong?"
+ },
+ "facts": "In October 1950, with North Korea near collapse, Chinese troops crossed the Yalu River and entered the Korean War. Hundreds of thousands of Chinese soldiers pushed United Nations forces back south that winter. The war ended in an armistice in 1953 with Korea still divided.",
+ "images": {
+  "road": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Chinese_Roadblock.jpg",
+   "credit": "Korean War, winter 1950 — PLA Academy of Military Science — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "chase": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Chinese_chasing_25th.jpg",
+   "credit": "Chinese forces chasing the US 25th Division, Korea, 1950 — PLA Daily — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "pow": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Chinese_POWs_south_of_Koto-ri_in_Korea_HM-SN-98-06779_%28cropped%29.JPEG",
+   "credit": "Chinese prisoners of war south of Koto-ri, Korea, December 1950 — Original photograph by Sgt. F. C. Kerr (USMC), cropped by Us — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "marines": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Astonished_Marines_of_the_5th_and_7th_Regiments%2C_who_hurled_back_a_surprise_onslaught_by_three_Chinese_communist_divisions%2C_hear_that_they_are_to_withdraw%21_Ca_HD-SN-99-03051.jpg",
+   "credit": "US Marines in the winter fighting, Korea, 1950 — Sgt. Frank C. Kerr — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "lines": [
+  {
+   "show": "road",
+   "tag": "OCT 1950",
+   "say": "In October 1950, with North Korea near collapse, China entered the Korean War."
+  },
+  {
+   "show": "chase",
+   "tag": "1950",
+   "say": "Hundreds of thousands of Chinese soldiers crossed the Yalu River."
+  },
+  {
+   "show": "pow",
+   "tag": "DEC 1950",
+   "say": "By winter, they had pushed United Nations forces back south.",
+   "also": "marines"
+  },
+  {
+   "show": "marines",
+   "tag": "1953",
+   "say": "The war ended in 1953, with Korea still divided."
+  }
+ ]
+}
