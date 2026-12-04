@@ -1,0 +1,14 @@
+{
+ "now": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2026_Donald_J_Trump_%28cropped_2%29.jpg",
+  "credit": "Donald Trump, 2026 — official White House photo — public domain (via Wikimedia Commons)"
+ },
+ "then": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Port_Said_from_air.jpg",
+  "credit": "Oil tanks burning at Port Said, Suez crisis, 1956 — Fleet Air Arm official photographer — Public domain (via Wikimedia Commons)",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ }
+}
