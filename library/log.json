@@ -364,5 +364,10 @@
   "date": "2026-12-04",
   "status": "skipped",
   "reason": "already posted today"
+ },
+ {
+  "date": "2026-12-04",
+  "status": "skipped",
+  "reason": "already posted today"
  }
 ]
