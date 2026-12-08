@@ -1,0 +1,14 @@
+{
+ "now": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Al_Faisaliah_Tower_%28xiquinhosilva%29_-_Flickr.jpg",
+  "credit": "Al Faisaliah Tower, Riyadh — xiquinhosilva — CC BY 4.0 (via Wikimedia Commons)"
+ },
+ "then": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/DesertStormDestroyedIraqiScud.jpg",
+  "credit": "Wreckage of an Iraqi Scud missile, Operation Desert Storm, 1991 — unknown, DoD photo, Joint Combat Camera — Public domain (via Wikimedia Commons)",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "slug": "scud-attacks-1991",
+ "event": "Iraqi Scud attacks on Saudi Arabia, 1991",
+ "then_year": 1991,
+ "actors": [
+  "Riyadh",
+  "Saudi Arabia",
+  "Saudi",
+  "Houthi",
+  "Houthis",
+  "missile",
+  "drone",
+  "tower",
+  "Yemen"
+ ],
+ "music": "Beyond the Lows",
+ "then_focus": [
+  0.5,
+  0.5
+ ],
+ "then": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/DesertStormDestroyedIraqiScud.jpg",
+  "credit": "Wreckage of an Iraqi Scud missile, Operation Desert Storm, 1991 — unknown, DoD photo, Joint Combat Camera — Public domain (via Wikimedia Commons)",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "now_people": [
+  {
+   "article": "Mohammed bin Salman",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  }
+ ],
+ "end_ideas": [
+  {
+   "title": "SAFE IN RIYADH?",
+   "sub": "THE SCUD WAR, 1991"
+  },
+  {
+   "title": "CAN SHIELDS HOLD?",
+   "sub": "THE SCUD WAR, 1991"
+  }
+ ],
+ "examples": {
+  "line1": "This week, Yemen's Houthis hit Riyadh's Al Faisaliah Tower with a drone, and said it was revenge for Saudi strikes.",
+  "line2": "But in 1991, Iraq fired Scud missiles at Saudi Arabia, and America rushed to defend it.",
+  "now_tag": "RIYADH · 2026",
+  "now": "Now missiles and drones are hitting Riyadh again.",
+  "question": "Can Saudi Arabia keep its capital safe?"
+ },
+ "facts": "In January 1991, as the coalition began air strikes on Iraq, Saddam Hussein fired Scud missiles at Saudi Arabia and Israel. American Patriot missile batteries were rushed in to shoot them down. On 25 February 1991 one Scud hit an American barracks in Dhahran, killing 28 US soldiers. The ground war ended three days later.",
+ "images": {
+  "scud": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/DesertStormDestroyedIraqiScud.jpg",
+   "credit": "Wreckage of an Iraqi Scud missile, Operation Desert Storm, 1991 — unknown, DoD photo, Joint Combat Camera — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "patriot": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Patriot_launch_unit.jpg",
+   "credit": "A Patriot missile launcher — Unknown author — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "dhahran": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Dhahran_warehouse_and_my_truck_1991_pre-SCUD_missle_attack.jpg",
+   "credit": "Dhahran, Saudi Arabia, 1991 — Dwcolbeth — CC BY 3.0 (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "remains": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Explosive_ordnance_disposal_technicians_inspect_the_remains_of_an_Iraqi_Scud_missile_that_was_shot_down_by_an_intercepting_Patriot_missile_during_Operation_Desert_Storm_-_DPLA_-_881132fa351187295532e1fefc86aa47.jpeg",
+   "credit": "Technicians inspect the remains of an Iraqi Scud shot down by a Patriot, Operation Desert Storm — Department of Defense. American Forces Information Service.  — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "lines": [
+  {
+   "show": "scud",
+   "tag": "JAN 1991",
+   "say": "In January 1991, Iraq began firing Scud missiles at Saudi Arabia and Israel."
+  },
+  {
+   "show": "patriot",
+   "tag": "1991",
+   "say": "American Patriot missiles were rushed in to shoot them down."
+  },
+  {
+   "show": "dhahran",
+   "tag": "DHAHRAN 1991",
+   "say": "On February 25th, one Scud hit an American barracks in Dhahran, killing twenty-eight soldiers."
+  },
+  {
+   "show": "remains",
+   "tag": "FEB 1991",
+   "say": "The ground war ended three days later."
+  }
+ ]
+}
