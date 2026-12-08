@@ -383,5 +383,10 @@
   "date": "2026-12-07",
   "status": "skipped",
   "reason": "already posted today"
+ },
+ {
+  "date": "2026-12-08",
+  "status": "skipped",
+  "reason": "no match passed the checks"
  }
 ]
