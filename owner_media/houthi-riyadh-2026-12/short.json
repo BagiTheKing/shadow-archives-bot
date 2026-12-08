@@ -7,7 +7,7 @@
   0.4
  ],
  "then_focus": [
-  0.5,
+  0.85,
   0.5
  ],
  "images": {
@@ -15,7 +15,7 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/DesertStormDestroyedIraqiScud.jpg",
    "credit": "Wreckage of an Iraqi Scud missile, Operation Desert Storm, 1991 — unknown, DoD photo, Joint Combat Camera — Public domain (via Wikimedia Commons)",
    "focus": [
-    0.5,
+    0.85,
     0.5
    ]
   },
