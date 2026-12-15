@@ -1,0 +1,113 @@
+{
+ "then_year": 1917,
+ "music": "Beyond the Lows",
+ "now_tag": "NOW",
+ "now_focus": [
+  0.5,
+  0.3
+ ],
+ "then_focus": [
+  0.5,
+  0.5
+ ],
+ "images": {
+  "table": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Bundesarchiv_Bild_183-R92623%2C_Brest-Litowsk%2C_Waffenstillstandsabkommen.jpg",
+   "credit": "The armistice negotiations at Brest-Litovsk, December 1917 — UnknownUnknown — CC BY-SA 3.0 de (via Wikimedia Commons)"
+  },
+  "arrival": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/At_the_Peace_Conference_in_Brest-Litovsk_%28arrival_of_the_Russian_delegation%29.jpg",
+   "credit": "Arrival of the Russian delegation at Brest-Litovsk — United States War Department — Public domain (via Wikimedia Commons)"
+  },
+  "kamenev": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Lev_Kamenev_arrives_at_Brest-Litovsk.jpg",
+   "credit": "Lev Kamenev arrives at Brest-Litovsk — Unknown authorUnknown author — Public domain (via Wikimedia Commons)"
+  },
+  "trotsky": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Leon_Trotsky_at_Brest-Litovsk_%281918%29.jpg",
+   "credit": "Leon Trotsky at Brest-Litovsk, 1918 — Unknown authorUnknown author — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  "ukr": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/UkrainianDelegationAtBrestLitovsk.jpeg",
+   "credit": "The Ukrainian delegation at Brest-Litovsk, 1918 — Bruckmann, F. — Public domain (via Wikimedia Commons)"
+  },
+  "ukr2": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Brest-litovsk-feb-9-1918b.jpg",
+   "credit": "Signing the peace with Ukraine, Brest-Litovsk, 9 February 1918 — Unknown authorUnknown author — Public domain (via Wikimedia Commons)"
+  },
+  "kyiv": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/%D0%9D%D0%B5%D0%BC%D1%86%D1%8B_%D0%B2_%D0%9A%D0%B8%D0%B5%D0%B2%D0%B5_%D0%BC%D0%B0%D1%80%D1%82_1918.jpg",
+   "credit": "German soldiers in Kyiv, March 1918 — UnknownUnknown — Public domain (via Wikimedia Commons)"
+  },
+  "map": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Map_Treaty_Brest-Litovsk_ru.png",
+   "credit": "Map of the Treaty of Brest-Litovsk, 1918 — Вычерчено в Военно-Топографическом отд. Москов. Област. Коми — Public domain (via Wikimedia Commons)"
+  },
+  "sign": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Le_prince_Leopold_de_Bavi%C3%A8re_signe_l%27armistice.jpg",
+   "credit": "Prince Leopold of Bavaria signs the armistice with Russia, Brest-Litovsk, December 1917 — Unknown authorUnknown author — Public domain (via Wikimedia Commons)"
+  }
+ },
+ "lines": [
+  {
+   "show": "opening",
+   "say": "This week, Trump said Putin agreed to holiday ceasefires in Ukraine."
+  },
+  {
+   "show": "opening",
+   "say": "But the last big ceasefire on that front came in 1917."
+  },
+  {
+   "show": "sign",
+   "tag": "15 DEC 1917",
+   "say": "On December 15th, 1917, Soviet Russia signed an armistice with Germany.",
+   "also": "table"
+  },
+  {
+   "show": "arrival",
+   "tag": "DEC 1917",
+   "say": "Peace talks began, and Germany demanded huge slices of Russian land.",
+   "also": "kamenev"
+  },
+  {
+   "show": "trotsky",
+   "tag": "FEB 1918",
+   "say": "Trotsky refused to sign. Germany advanced again."
+  },
+  {
+   "show": "ukr",
+   "tag": "9 FEB 1918",
+   "say": "Ukraine signed its own peace with Germany.",
+   "also": "ukr2"
+  },
+  {
+   "show": "kyiv",
+   "tag": "MARCH 1918",
+   "say": "Then German troops marched into Kyiv."
+  },
+  {
+   "show": "map",
+   "tag": "3 MARCH 1918",
+   "say": "In March, Russia signed away Ukraine, Poland and the Baltics. The ceasefire had ended in surrender."
+  },
+  {
+   "show": "now",
+   "tag": "MOSCOW · 2026",
+   "say": "Now Moscow and Kyiv back short truces over the holidays."
+  },
+  {
+   "show": "end",
+   "say": "Can a short ceasefire lead to a lasting peace?"
+  }
+ ],
+ "end": {
+  "title": "CEASEFIRE OR TRAP?",
+  "sub": "BREST-LITOVSK, 1917",
+  "pointer": "TELL US IN THE COMMENTS",
+  "arrow": "right"
+ }
+}
