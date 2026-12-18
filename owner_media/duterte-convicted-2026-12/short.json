@@ -1,0 +1,123 @@
+{
+ "then_year": 2001,
+ "music": "Beyond the Lows",
+ "now_tag": "NOW",
+ "now_focus": [
+  0.5,
+  0.3
+ ],
+ "then_focus": [
+  0.5,
+  0.3
+ ],
+ "images": {
+  "e1": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Joseph_Estrada_official_presidential_portrait.jpg",
+   "credit": "Joseph Estrada, official presidential portrait, 1998 — Government of the Philippines — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  "e2": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Joseph_Estrada_1998.jpg",
+   "credit": "Joseph Estrada, 1998 — Helene C. Stikkel — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  "e3": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Joseph_estrada_2000.jpg",
+   "credit": "Joseph Estrada, 2000 — Helene C. Stikkel — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  "e4": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/PhilippinePresidentJosephEstrada.jpg",
+   "credit": "President Joseph Estrada, 2000 — Helene C. Stikkel — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  "crowd": {
+   "video": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/94/2001_Oath_Taking_of_Gloria_Macapagal_Arroyo%2C_14th_President_of_the_Republic_of_the_Philippines_-_January_20.webm/2001_Oath_Taking_of_Gloria_Macapagal_Arroyo%2C_14th_President_of_the_Republic_of_the_Philippines_-_January_20.webm.480p.vp9.webm",
+   "start": 72,
+   "duration": 1031.011,
+   "x": 0.5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/2001_Oath_Taking_of_Gloria_Macapagal_Arroyo%2C_14th_President_of_the_Republic_of_the_Philippines_-_January_20.webm",
+   "credit": "Crowds at EDSA as Gloria Macapagal Arroyo takes the oath, 20 January 2001 — Radio Television Malacañang — Public domain (via Wikimedia Commons)"
+  },
+  "oath": {
+   "video": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/94/2001_Oath_Taking_of_Gloria_Macapagal_Arroyo%2C_14th_President_of_the_Republic_of_the_Philippines_-_January_20.webm/2001_Oath_Taking_of_Gloria_Macapagal_Arroyo%2C_14th_President_of_the_Republic_of_the_Philippines_-_January_20.webm.480p.vp9.webm",
+   "start": 24,
+   "duration": 1031.011,
+   "x": 0.5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/2001_Oath_Taking_of_Gloria_Macapagal_Arroyo%2C_14th_President_of_the_Republic_of_the_Philippines_-_January_20.webm",
+   "credit": "Gloria Macapagal Arroyo takes the oath as president, 20 January 2001 — Radio Television Malacañang — Public domain (via Wikimedia Commons)"
+  },
+  "crowd2": {
+   "video": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/94/2001_Oath_Taking_of_Gloria_Macapagal_Arroyo%2C_14th_President_of_the_Republic_of_the_Philippines_-_January_20.webm/2001_Oath_Taking_of_Gloria_Macapagal_Arroyo%2C_14th_President_of_the_Republic_of_the_Philippines_-_January_20.webm.480p.vp9.webm",
+   "start": 96,
+   "duration": 1031.011,
+   "x": 0.5,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/2001_Oath_Taking_of_Gloria_Macapagal_Arroyo%2C_14th_President_of_the_Republic_of_the_Philippines_-_January_20.webm",
+   "credit": "Crowds at EDSA as Gloria Macapagal Arroyo takes the oath, 20 January 2001 — Radio Television Malacañang — Public domain (via Wikimedia Commons)"
+  }
+ },
+ "lines": [
+  {
+   "show": "opening",
+   "say": "This week, the Philippine Senate convicted Vice President Sara Duterte of unexplained wealth."
+  },
+  {
+   "show": "opening",
+   "say": "But in 2001, a Philippine president was removed before his impeachment trial ended."
+  },
+  {
+   "show": "e1",
+   "tag": "1998",
+   "say": "Joseph Estrada, a former film star, won the presidency in 1998.",
+   "also": "e2"
+  },
+  {
+   "show": "e3",
+   "tag": "2000",
+   "say": "In 2000, he was accused of taking illegal gambling payoffs. The House impeached him.",
+   "also": "e4"
+  },
+  {
+   "show": "crowd",
+   "tag": "JAN 2001",
+   "say": "In January 2001, his Senate trial collapsed, and huge crowds gathered on EDSA."
+  },
+  {
+   "show": "oath",
+   "tag": "20 JAN 2001",
+   "say": "On January 20th, his vice president, Gloria Macapagal Arroyo, took the oath as president."
+  },
+  {
+   "show": "crowd2",
+   "tag": "2001",
+   "say": "Estrada was out, without ever being convicted by the Senate."
+  },
+  {
+   "show": "now",
+   "tag": "MANILA · 2026",
+   "say": "Now Duterte is removed from office and barred from public office for life."
+  },
+  {
+   "show": "end",
+   "say": "Who should decide when a leader must go?"
+  }
+ ],
+ "end": {
+  "title": "WHO REMOVES A LEADER?",
+  "sub": "MANILA, 2001",
+  "pointer": "TELL US IN THE COMMENTS",
+  "arrow": "right"
+ }
+}
