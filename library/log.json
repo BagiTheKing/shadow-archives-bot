@@ -566,5 +566,10 @@
   "date": "2026-12-18",
   "status": "skipped",
   "reason": "no match passed the checks"
+ },
+ {
+  "date": "2026-12-18",
+  "status": "skipped",
+  "reason": "no match passed the checks"
  }
 ]
