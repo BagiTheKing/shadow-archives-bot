@@ -1,0 +1,14 @@
+{
+ "now": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2026_Donald_J_Trump_%28cropped_2%29.jpg",
+  "credit": "Donald Trump, 2026 — official White House photo — public domain (via Wikimedia Commons)"
+ },
+ "then": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Christmas_Truce_1914_IWM_Q_50719.jpg",
+  "credit": "British and German soldiers meet in No Man's Land, Christmas 1914 — Harold Burge Robson — Public domain (via Wikimedia Commons)",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ }
+}

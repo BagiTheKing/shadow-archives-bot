@@ -1,0 +1,107 @@
+{
+ "slug": "christmas-truce-1914",
+ "event": "The Christmas Truce, 1914",
+ "then_year": 1914,
+ "actors": [
+  "Christmas ceasefire",
+  "holiday ceasefire",
+  "Christmas truce",
+  "truce",
+  "ceasefire",
+  "Orthodox Christmas"
+ ],
+ "music": "Beyond the Lows",
+ "then_focus": [
+  0.5,
+  0.5
+ ],
+ "then": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Christmas_Truce_1914_IWM_Q_50719.jpg",
+  "credit": "British and German soldiers meet in No Man's Land, Christmas 1914 — Harold Burge Robson — Public domain (via Wikimedia Commons)",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "now_people": [
+  {
+   "article": "Donald Trump",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "article": "Volodymyr Zelensky",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  }
+ ],
+ "end_ideas": [
+  {
+   "title": "TRUCE OR PAUSE?",
+   "sub": "CHRISTMAS, 1914"
+  }
+ ],
+ "examples": {
+  "line1": "This week, Russia and Ukraine began a Christmas ceasefire brokered by the US.",
+  "line2": "But the most famous Christmas ceasefire came in 1914.",
+  "now_tag": "KYIV · 2026",
+  "now": "Now both sides accuse each other of breaking it.",
+  "question": "Do Christmas ceasefires ever lead to peace?"
+ },
+ "facts": "At Christmas 1914, in places along the Western Front, British and German soldiers stopped fighting. German soldiers lit candles and sang carols; on Christmas morning men climbed out of the trenches and shook hands in No Man's Land, swapped gifts and buried their dead. Commanders banned a repeat and the war went on until November 1918.",
+ "images": {
+  "truce": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Christmas_Truce_1914_IWM_Q_50719.jpg",
+   "credit": "British and German soldiers meet in No Man's Land, Christmas 1914 — Harold Burge Robson — Public domain (via Wikimedia Commons)"
+  },
+  "carols": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Weihachtsfriede.jpg",
+   "credit": "German soldiers at Christmas 1914 (Weihnachtsfriede) — Imperial War Museum — Public domain (via Wikimedia Commons)"
+  },
+  "hands": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Christmas_Truce_on_the_Western_Front%2C_1914_Q50721.jpg",
+   "credit": "British and German soldiers during the Christmas Truce, 1914 — Unknown authorUnknown author — Public domain (via Wikimedia Commons)"
+  },
+  "nml": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/The_Christmas_Truce_on_the_Western_Front%2C_1914_Q50720.jpg",
+   "credit": "The Christmas Truce on the Western Front, 1914 — Unknown authorUnknown author — Public domain (via Wikimedia Commons)"
+  },
+  "lantern": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Christmas_Truce_by_Frederic_Villiers.jpg",
+   "credit": "The Christmas Truce, illustration by Frederic Villiers, 1915 — Frederic Villiers (1851–1922) — Public domain (via Wikimedia Commons)"
+  }
+ },
+ "lines": [
+  {
+   "show": "truce",
+   "tag": "24 DEC 1914",
+   "say": "At Christmas 1914, in places along the Western Front, the guns fell silent.",
+   "also": "nml"
+  },
+  {
+   "show": "carols",
+   "tag": "DEC 1914",
+   "say": "German soldiers lit candles and sang carols from their trenches."
+  },
+  {
+   "show": "hands",
+   "tag": "25 DEC 1914",
+   "say": "On Christmas morning, British and German soldiers climbed out and shook hands.",
+   "also": "truce"
+  },
+  {
+   "show": "nml",
+   "tag": "25 DEC 1914",
+   "say": "They traded cigarettes and food, and buried their dead side by side."
+  },
+  {
+   "show": "lantern",
+   "tag": "1915",
+   "say": "The generals banned a repeat. The war went on for almost four more years."
+  }
+ ]
+}
