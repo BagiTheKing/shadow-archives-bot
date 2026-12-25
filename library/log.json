@@ -666,5 +666,13 @@
   "date": "2026-12-24",
   "status": "skipped",
   "reason": "already posted today"
+ },
+ {
+  "date": "2026-12-25",
+  "status": "posted",
+  "url": "https://youtube.com/shorts/WTc8c77UOqs",
+  "slug": "berlin-crisis-1961",
+  "headline": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+  "title": "Today Russia attacks Ukraine, echoing 1961 Berlin tank standoff #shorts"
  }
 ]
