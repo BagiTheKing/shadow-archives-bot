@@ -1,0 +1,99 @@
+{
+ "then_year": 1961,
+ "music": "Beyond the Lows",
+ "now_tag": "NOW",
+ "now_focus": [
+  0.5,
+  0.3
+ ],
+ "then_focus": [
+  0.5,
+  0.5
+ ],
+ "images": {
+  "landing": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/2506-landing_%281%29.jpg",
+   "credit": "Landing craft at the Bay of Pigs, April 1961 — Unknown authorUnknown author — Public domain (via Wikimedia Commons)"
+  },
+  "ship": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/2506-houston.jpg",
+   "credit": "The freighter Houston burning at the Bay of Pigs, April 1961 — Unknown authorUnknown author — Public domain (via Wikimedia Commons)"
+  },
+  "jets": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/A4D-2_Skyhawks_of_VA-34_in_flight_over_USS_Essex_%28CVS-9%29_during_the_Bay_of_Pigs_Invasion_in_April_1961.jpg",
+   "credit": "A4D-2 Skyhawks of VA-34 in flight over USS Essex during the Bay of Pigs invasion, April 1961 — Robert L. Lawson — Public domain (via Wikimedia Commons)"
+  },
+  "fidel": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Fidel_%28cropped%29.jpg",
+   "credit": "Fidel Castro, 1961 — Alberto Korda — Public domain (via Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  "captured": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Brigadistas_capturados_na_Ba%C3%ADa_dos_Porcos_1961.jpg",
+   "credit": "Captured Brigade 2506 exiles after the Bay of Pigs, 1961 — Miguel Vinas — Public domain (via Wikimedia Commons)"
+  },
+  "orange": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Kennedy_greet_2506_Brigade_%281962-12-29%29.jpg",
+   "credit": "President and Mrs. Kennedy greet Brigade 2506, Orange Bowl, 29 December 1962 — Cecil Stoughton — Public domain (via Wikimedia Commons)"
+  },
+  "meet": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/JFK_Brigade_2506_meeting.jpg",
+   "credit": "President Kennedy meets members of Brigade 2506, 1962 — Cecil Stoughton — Public domain (via Wikimedia Commons)"
+  }
+ },
+ "lines": [
+  {
+   "show": "opening",
+   "say": "This week, Trump said US forces struck a military site in Havana."
+  },
+  {
+   "show": "opening",
+   "say": "But in 1961, a US-backed attack on Cuba ended in disaster."
+  },
+  {
+   "show": "landing",
+   "tag": "APRIL 1961",
+   "say": "In April 1961, about 1,400 Cuban exiles, trained and funded by the CIA, landed at the Bay of Pigs.",
+   "also": "ship"
+  },
+  {
+   "show": "jets",
+   "tag": "APRIL 1961",
+   "say": "President Kennedy refused to send American forces to save them."
+  },
+  {
+   "show": "fidel",
+   "tag": "1961",
+   "say": "Fidel Castro's army crushed the landing in three days."
+  },
+  {
+   "show": "captured",
+   "tag": "1961",
+   "say": "More than 1,100 exiles were captured."
+  },
+  {
+   "show": "orange",
+   "tag": "DEC 1962",
+   "say": "Cuba freed them for food and medicine. The attack had failed, and Castro stayed in power.",
+   "also": "meet"
+  },
+  {
+   "show": "now",
+   "tag": "WASHINGTON · 2026",
+   "say": "Now Trump says this first phase is not the end."
+  },
+  {
+   "show": "end",
+   "say": "Can America change Cuba by force?"
+  }
+ ],
+ "end": {
+  "title": "CAN FORCE FREE CUBA?",
+  "sub": "BAY OF PIGS, 1961",
+  "pointer": "TELL US IN THE COMMENTS",
+  "arrow": "right"
+ }
+}
