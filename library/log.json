@@ -743,5 +743,13 @@
   "date": "2026-12-30",
   "status": "skipped",
   "reason": "already posted today"
+ },
+ {
+  "date": "2026-12-31",
+  "status": "posted",
+  "url": "https://youtube.com/shorts/QVo8ge1-ALI",
+  "slug": "spanish-civil-war-1936",
+  "headline": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+  "title": "Spain’s king nominates right‑wing leader – a 1936 coup reminder #shorts"
  }
 ]
