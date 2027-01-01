@@ -761,5 +761,13 @@
   "date": "2026-12-31",
   "status": "skipped",
   "reason": "already posted today"
+ },
+ {
+  "date": "2027-01-01",
+  "status": "posted",
+  "url": "https://youtube.com/shorts/m_L_iDeOFkQ",
+  "slug": "london-blitz-1940",
+  "headline": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+  "title": "Today, Putin admits missile hit NATO territory – 1940: German bombers raided London #shorts"
  }
 ]
